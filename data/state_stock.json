@@ -29,6 +29,16 @@
       "sl_distance_pct": 7.473,
       "opened": "2026-11-06",
       "price_basis": "close_of_signal_bar"
+    },
+    "LLY": {
+      "side": "long",
+      "entry": 1428.54,
+      "stop": 1346.3834,
+      "size": 16.5,
+      "risk_amount": 0.95,
+      "sl_distance_pct": 5.751,
+      "opened": "2026-12-07",
+      "price_basis": "close_of_signal_bar"
     }
   },
   "closed": [
