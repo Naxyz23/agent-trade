@@ -20,16 +20,6 @@
       "opened": "2026-11-06",
       "price_basis": "close_of_signal_bar"
     },
-    "LLY": {
-      "side": "long",
-      "entry": 1428.54,
-      "stop": 1346.3834,
-      "size": 16.5,
-      "risk_amount": 0.95,
-      "sl_distance_pct": 5.751,
-      "opened": "2026-12-07",
-      "price_basis": "close_of_signal_bar"
-    },
     "JPM": {
       "side": "short",
       "entry": 294.09,
@@ -89,9 +79,21 @@
       "pnl_pct_net": 0.973,
       "pnl_amount": 0.24,
       "why": "ema50_cross"
+    },
+    {
+      "symbol": "LLY",
+      "side": "long",
+      "entry": 1428.54,
+      "exit": 1346.3834,
+      "opened": "2026-12-07",
+      "closed": "2026-12-15",
+      "size": 16.5,
+      "pnl_pct_net": -5.891,
+      "pnl_amount": -0.972,
+      "why": "stop"
     }
   ],
-  "consecutive_losses": 0,
+  "consecutive_losses": 1,
   "paused_until": "2026-11-06",
   "version": 3
 }

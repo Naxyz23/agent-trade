@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "equity": 95.1597,
+  "equity": 94.1877,
   "peak": 100.0,
   "halted": false,
   "halt_reason": null,
@@ -81,11 +81,18 @@
       "amount": 0.24,
       "equity": 95.1597,
       "note": "WMT ema50_cross"
+    },
+    {
+      "at": "2026-12-16T17:34:38+00:00",
+      "event": "pnl",
+      "amount": -0.972,
+      "equity": 94.1877,
+      "note": "LLY stop"
     }
   ],
   "open_by_group": {
     "crypto": 3,
     "gold": 1,
-    "stock": 4
+    "stock": 3
   }
 }
