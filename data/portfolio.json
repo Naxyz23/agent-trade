@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "equity": 94.9197,
+  "equity": 95.1597,
   "peak": 100.0,
   "halted": false,
   "halt_reason": null,
@@ -74,6 +74,13 @@
       "amount": -1.0056,
       "equity": 94.9197,
       "note": "MSFT stop"
+    },
+    {
+      "at": "2026-12-16T02:39:46+00:00",
+      "event": "pnl",
+      "amount": 0.24,
+      "equity": 95.1597,
+      "note": "WMT ema50_cross"
     }
   ],
   "open_by_group": {
