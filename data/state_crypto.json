@@ -29,6 +29,16 @@
       "sl_distance_pct": 18.524,
       "opened": "2026-11-18",
       "price_basis": "close_of_signal_bar"
+    },
+    "BTC": {
+      "side": "short",
+      "entry": 44774.6,
+      "stop": 51128.8778,
+      "size": 6.64,
+      "risk_amount": 0.94,
+      "sl_distance_pct": 14.192,
+      "opened": "2026-12-17",
+      "price_basis": "close_of_signal_bar"
     }
   },
   "closed": [
