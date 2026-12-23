@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:52:44+00:00",
-  "run_date": "2026-12-22",
+  "generated_at": "2026-12-23T13:36:54+00:00",
+  "run_date": "2026-12-23",
   "spec_version": "cngoal-6.1",
   "engine_version": "0.9.2",
   "rules_config": {
@@ -82,63 +82,6 @@
       "asset_class": "commodity"
     },
     {
-      "symbol": "USOIL",
-      "rule": "setup_forming",
-      "kind": "watch",
-      "direction": "short",
-      "score": 40,
-      "price": 81.94000244140625,
-      "reasons": [
-        "ผ่าน 3/4 ข้อฝั่ง SHORT — ยังขาด: candle bearish",
-        "ยังไม่ใช่สัญญาณเข้า แค่บอกให้รู้ว่าใกล้ครบ"
-      ],
-      "levels": {},
-      "evidence": {
-        "close": 81.94,
-        "open": 81.58,
-        "high": 82.73,
-        "low": 81.01,
-        "ema20": 82.1146,
-        "ema50": 85.9228,
-        "ema200": 85.1723,
-        "rsi14": 46.8349,
-        "atr14": 3.1445,
-        "atr_pct": 3.8375,
-        "adx14": 24.8319,
-        "swing_low10": 75.57,
-        "swing_high10": 83.34,
-        "ret_5d": 5.7018,
-        "ret_20d": -2.4292,
-        "regime": "bear",
-        "candle": "-",
-        "spec": "cngoal-6.1"
-      },
-      "checklist": [
-        {
-          "n": 1,
-          "name": "EMA200 หันลง",
-          "pass": true
-        },
-        {
-          "n": 2,
-          "name": "ปิด < EMA20",
-          "pass": true
-        },
-        {
-          "n": 3,
-          "name": "RSI < 50",
-          "pass": true
-        },
-        {
-          "n": 4,
-          "name": "candle bearish",
-          "pass": false
-        }
-      ],
-      "bar_date": "2026-12-21",
-      "asset_class": "commodity"
-    },
-    {
       "symbol": "SLV",
       "rule": "deep_drawdown",
       "kind": "watch",
@@ -166,42 +109,6 @@
         "swing_high10": 42.55,
         "ret_5d": 0.3974,
         "ret_20d": 2.5156,
-        "regime": "bear",
-        "candle": "-",
-        "spec": "cngoal-6.1"
-      },
-      "checklist": [],
-      "bar_date": "2026-12-21",
-      "asset_class": "commodity"
-    },
-    {
-      "symbol": "USOIL",
-      "rule": "deep_drawdown",
-      "kind": "watch",
-      "direction": "neutral",
-      "score": 35,
-      "price": 81.94000244140625,
-      "reasons": [
-        "ต่ำกว่าจุดสูงสุด 60 วัน (104.1) อยู่ -21.3%",
-        "สถานะ EMA200: bear"
-      ],
-      "levels": {},
-      "evidence": {
-        "close": 81.94,
-        "open": 81.58,
-        "high": 82.73,
-        "low": 81.01,
-        "ema20": 82.1146,
-        "ema50": 85.9228,
-        "ema200": 85.1723,
-        "rsi14": 46.8349,
-        "atr14": 3.1445,
-        "atr_pct": 3.8375,
-        "adx14": 24.8319,
-        "swing_low10": 75.57,
-        "swing_high10": 83.34,
-        "ret_5d": 5.7018,
-        "ret_20d": -2.4292,
         "regime": "bear",
         "candle": "-",
         "spec": "cngoal-6.1"
@@ -238,13 +145,13 @@
   "halts": [],
   "events": [],
   "data_health": {
-    "oldest_bar_age_days": 1,
+    "oldest_bar_age_days": 2,
     "stale_symbols": [],
     "per_symbol": [
       {
         "symbol": "XAU",
         "source": "yahoo",
-        "bar_date": "2026-12-21",
+        "bar_date": "2026-12-22",
         "bar_age_days": 1,
         "max_age_days": 5,
         "stale": false
@@ -253,14 +160,14 @@
         "symbol": "SLV",
         "source": "yahoo",
         "bar_date": "2026-12-21",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
       {
         "symbol": "USOIL",
         "source": "yahoo",
-        "bar_date": "2026-12-21",
+        "bar_date": "2026-12-22",
         "bar_age_days": 1,
         "max_age_days": 5,
         "stale": false
@@ -272,15 +179,15 @@
       "symbol": "XAU",
       "name": "Gold Futures",
       "class": "metal",
-      "close": 3635.8999,
-      "chg_5d_pct": -1.46,
-      "chg_20d_pct": 3.43,
-      "rsi14": 40.98,
+      "close": 3607.3,
+      "chg_5d_pct": -3.5,
+      "chg_20d_pct": -1.21,
+      "rsi14": 39.35,
       "regime": "bear",
       "above_ema20": false,
       "candle": "-",
       "in_position": true,
-      "bar_date": "2026-12-21",
+      "bar_date": "2026-12-22",
       "bar_age_days": 1,
       "source": "yahoo",
       "stale": false
@@ -298,7 +205,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-21",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -306,15 +213,15 @@
       "symbol": "USOIL",
       "name": "WTI Crude",
       "class": "commodity",
-      "close": 81.94,
-      "chg_5d_pct": 5.7,
-      "chg_20d_pct": -2.43,
-      "rsi14": 46.83,
+      "close": 84.34,
+      "chg_5d_pct": 10.86,
+      "chg_20d_pct": 5.2,
+      "rsi14": 52.25,
       "regime": "bear",
-      "above_ema20": false,
+      "above_ema20": true,
       "candle": "-",
       "in_position": false,
-      "bar_date": "2026-12-21",
+      "bar_date": "2026-12-22",
       "bar_age_days": 1,
       "source": "yahoo",
       "stale": false
