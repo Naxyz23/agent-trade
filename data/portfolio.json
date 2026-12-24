@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "equity": 94.1877,
+  "equity": 95.6099,
   "peak": 100.0,
   "halted": false,
   "halt_reason": null,
@@ -88,11 +88,18 @@
       "amount": -0.972,
       "equity": 94.1877,
       "note": "LLY stop"
+    },
+    {
+      "at": "2026-12-24T14:21:16+00:00",
+      "event": "pnl",
+      "amount": 1.4222,
+      "equity": 95.6099,
+      "note": "NFLX ema50_cross"
     }
   ],
   "open_by_group": {
     "crypto": 4,
     "gold": 1,
-    "stock": 3
+    "stock": 2
   }
 }

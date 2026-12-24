@@ -1,15 +1,5 @@
 {
   "positions": {
-    "NFLX": {
-      "side": "short",
-      "entry": 70.3,
-      "stop": 73.9998,
-      "size": 18.34,
-      "risk_amount": 0.97,
-      "sl_distance_pct": 5.263,
-      "opened": "2026-10-09",
-      "price_basis": "close_of_signal_bar"
-    },
     "GOOG": {
       "side": "short",
       "entry": 283.93,
@@ -91,9 +81,21 @@
       "pnl_pct_net": -5.891,
       "pnl_amount": -0.972,
       "why": "stop"
+    },
+    {
+      "symbol": "NFLX",
+      "side": "short",
+      "entry": 70.3,
+      "exit": 64.75,
+      "opened": "2026-10-09",
+      "closed": "2026-12-23",
+      "size": 18.34,
+      "pnl_pct_net": 7.755,
+      "pnl_amount": 1.4222,
+      "why": "ema50_cross"
     }
   ],
-  "consecutive_losses": 1,
+  "consecutive_losses": 0,
   "paused_until": "2026-11-06",
   "version": 3
 }
