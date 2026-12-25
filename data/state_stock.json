@@ -9,16 +9,6 @@
       "sl_distance_pct": 7.473,
       "opened": "2026-11-06",
       "price_basis": "close_of_signal_bar"
-    },
-    "JPM": {
-      "side": "short",
-      "entry": 294.09,
-      "stop": 309.7992,
-      "size": 17.77,
-      "risk_amount": 0.95,
-      "sl_distance_pct": 5.342,
-      "opened": "2026-12-14",
-      "price_basis": "close_of_signal_bar"
     }
   },
   "closed": [
@@ -93,9 +83,21 @@
       "pnl_pct_net": 7.755,
       "pnl_amount": 1.4222,
       "why": "ema50_cross"
+    },
+    {
+      "symbol": "JPM",
+      "side": "short",
+      "entry": 294.09,
+      "exit": 310.58,
+      "opened": "2026-12-14",
+      "closed": "2026-12-24",
+      "size": 17.77,
+      "pnl_pct_net": -5.747,
+      "pnl_amount": -1.0213,
+      "why": "stop_gap"
     }
   ],
-  "consecutive_losses": 0,
+  "consecutive_losses": 1,
   "paused_until": "2026-11-06",
   "version": 3
 }

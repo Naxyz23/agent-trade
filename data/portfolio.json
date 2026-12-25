@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "equity": 95.6099,
+  "equity": 94.5886,
   "peak": 100.0,
   "halted": false,
   "halt_reason": null,
@@ -95,11 +95,18 @@
       "amount": 1.4222,
       "equity": 95.6099,
       "note": "NFLX ema50_cross"
+    },
+    {
+      "at": "2026-12-25T14:17:20+00:00",
+      "event": "pnl",
+      "amount": -1.0213,
+      "equity": 94.5886,
+      "note": "JPM stop_gap"
     }
   ],
   "open_by_group": {
     "crypto": 4,
     "gold": 1,
-    "stock": 2
+    "stock": 1
   }
 }
