@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "equity": 94.5886,
+  "equity": 93.637,
   "peak": 100.0,
   "halted": false,
   "halt_reason": null,
@@ -102,10 +102,17 @@
       "amount": -1.0213,
       "equity": 94.5886,
       "note": "JPM stop_gap"
+    },
+    {
+      "at": "2026-12-26T05:49:17+00:00",
+      "event": "pnl",
+      "amount": -0.9516,
+      "equity": 93.637,
+      "note": "BTC stop"
     }
   ],
   "open_by_group": {
-    "crypto": 4,
+    "crypto": 3,
     "gold": 1,
     "stock": 1
   }

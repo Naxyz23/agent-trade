@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T05:56:27+00:00",
-  "run_date": "2026-12-25",
+  "generated_at": "2026-12-26T05:49:17+00:00",
+  "run_date": "2026-12-26",
   "spec_version": "cngoal-6.1",
   "engine_version": "0.9.2",
   "rules_config": {
@@ -23,7 +23,54 @@
   "group": "crypto",
   "universe_size": 4,
   "context_size": 0,
-  "signals": [],
+  "signals": [
+    {
+      "symbol": "BTC",
+      "rule": "cngoal_exit",
+      "kind": "exit",
+      "direction": "short",
+      "score": 95,
+      "price": 51128.8778,
+      "reasons": [
+        "ปิดไม้ SHORT — ชน SL",
+        "เข้าที่ 4.477e+04 เมื่อ 2026-12-17 · ออกที่ 5.113e+04 → -14.19% ก่อนค่าธรรมเนียม",
+        "กฎ v5.1 ปิดทั้งตอนกำไรและตอนขาดทุน — ไม่มีเงื่อนไข 'เฉพาะตอนกำไร'",
+        "⚠ ไส้บนหลุด SL (5.134e+04) แล้วย่อกลับปิดที่ 4.986e+04 — SL order บนกระดานตัดไปแล้ว ระบบจึงถือว่าไม้นี้ปิด"
+      ],
+      "levels": {
+        "entry": 44774.6,
+        "exit": 51128.8778,
+        "stop": 51128.8778,
+        "close": 49864.7,
+        "pnl_pct_gross": -14.19,
+        "pnl_pct_net": -14.33,
+        "reason": "stop"
+      },
+      "evidence": {
+        "close": 49864.7,
+        "open": 49183.0,
+        "high": 51340.0,
+        "low": 49081.9,
+        "ema20": 48617.6186,
+        "ema50": 55684.1395,
+        "ema200": 68162.1398,
+        "rsi14": 49.1684,
+        "atr14": 2889.7844,
+        "atr_pct": 5.7953,
+        "adx14": 35.6308,
+        "swing_low10": 42450.8,
+        "swing_high10": 51340.0,
+        "ret_5d": 7.4557,
+        "ret_20d": 15.8898,
+        "regime": "bear",
+        "candle": "bearish pin bar",
+        "spec": "cngoal-6.1"
+      },
+      "checklist": [],
+      "bar_date": "2026-12-25",
+      "asset_class": "crypto"
+    }
+  ],
   "open_positions": [
     {
       "symbol": "SOL",
@@ -57,32 +104,23 @@
       "sl_distance_pct": 18.524,
       "opened": "2026-11-18",
       "price_basis": "close_of_signal_bar"
-    },
-    {
-      "symbol": "BTC",
-      "side": "short",
-      "entry": 44774.6,
-      "stop": 51128.8778,
-      "size": 6.64,
-      "risk_amount": 0.94,
-      "sl_distance_pct": 14.192,
-      "opened": "2026-12-17",
-      "price_basis": "close_of_signal_bar"
     }
   ],
   "portfolio": {
-    "equity": 95.6099,
+    "equity": 93.637,
     "peak": 100.0,
-    "drawdown_pct": 4.39,
+    "drawdown_pct": 6.36,
     "halted": false,
     "risk_pct_per_trade": 1.0
   },
   "risk_state": {
-    "consecutive_losses": 1,
+    "consecutive_losses": 2,
     "paused_until": "2026-09-19"
   },
   "halts": [],
-  "events": [],
+  "events": [
+    "BTC: ปิดไม้ที่ 5.113e+04 → -14.33% สุทธิ (-0.95 USDT)"
+  ],
   "data_health": {
     "oldest_bar_age_days": 2,
     "stale_symbols": [],
@@ -90,7 +128,7 @@
       {
         "symbol": "BTC",
         "source": "kraken",
-        "bar_date": "2026-12-24",
+        "bar_date": "2026-12-25",
         "bar_age_days": 1,
         "max_age_days": 2,
         "stale": false
@@ -98,7 +136,7 @@
       {
         "symbol": "ETH",
         "source": "kraken",
-        "bar_date": "2026-12-24",
+        "bar_date": "2026-12-25",
         "bar_age_days": 1,
         "max_age_days": 2,
         "stale": false
@@ -106,7 +144,7 @@
       {
         "symbol": "SOL",
         "source": "kraken",
-        "bar_date": "2026-12-24",
+        "bar_date": "2026-12-25",
         "bar_age_days": 1,
         "max_age_days": 2,
         "stale": false
@@ -114,7 +152,7 @@
       {
         "symbol": "BNB",
         "source": "yahoo",
-        "bar_date": "2026-12-23",
+        "bar_date": "2026-12-24",
         "bar_age_days": 2,
         "max_age_days": 3,
         "stale": false
@@ -126,15 +164,15 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "class": "crypto",
-      "close": 49183.0,
-      "chg_5d_pct": 4.55,
-      "chg_20d_pct": 8.25,
-      "rsi14": 47.39,
+      "close": 49864.7,
+      "chg_5d_pct": 7.46,
+      "chg_20d_pct": 15.89,
+      "rsi14": 49.17,
       "regime": "bear",
       "above_ema20": true,
-      "candle": "bullish engulfing",
+      "candle": "bearish pin bar",
       "in_position": true,
-      "bar_date": "2026-12-24",
+      "bar_date": "2026-12-25",
       "bar_age_days": 1,
       "source": "kraken",
       "stale": false
@@ -143,15 +181,15 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "class": "crypto",
-      "close": 1560.0,
-      "chg_5d_pct": -0.2,
-      "chg_20d_pct": 10.52,
-      "rsi14": 50.96,
+      "close": 1587.9,
+      "chg_5d_pct": 3.08,
+      "chg_20d_pct": 19.57,
+      "rsi14": 53.28,
       "regime": "bear",
       "above_ema20": true,
       "candle": "-",
       "in_position": true,
-      "bar_date": "2026-12-24",
+      "bar_date": "2026-12-25",
       "bar_age_days": 1,
       "source": "kraken",
       "stale": false
@@ -160,15 +198,15 @@
       "symbol": "SOL",
       "name": "Solana",
       "class": "crypto",
-      "close": 61.18,
-      "chg_5d_pct": 1.54,
-      "chg_20d_pct": 6.31,
-      "rsi14": 47.93,
+      "close": 61.29,
+      "chg_5d_pct": 3.1,
+      "chg_20d_pct": 8.36,
+      "rsi14": 48.17,
       "regime": "bear",
       "above_ema20": true,
-      "candle": "bullish engulfing",
+      "candle": "-",
       "in_position": true,
-      "bar_date": "2026-12-24",
+      "bar_date": "2026-12-25",
       "bar_age_days": 1,
       "source": "kraken",
       "stale": false
@@ -177,15 +215,15 @@
       "symbol": "BNB",
       "name": "BNB",
       "class": "crypto",
-      "close": 453.5086,
-      "chg_5d_pct": 2.4,
-      "chg_20d_pct": -12.71,
-      "rsi14": 41.25,
+      "close": 463.3741,
+      "chg_5d_pct": 2.07,
+      "chg_20d_pct": 8.05,
+      "rsi14": 45.09,
       "regime": "bear",
-      "above_ema20": false,
-      "candle": "-",
+      "above_ema20": true,
+      "candle": "bullish engulfing",
       "in_position": true,
-      "bar_date": "2026-12-23",
+      "bar_date": "2026-12-24",
       "bar_age_days": 2,
       "source": "yahoo",
       "stale": false

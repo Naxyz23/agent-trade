@@ -29,16 +29,6 @@
       "sl_distance_pct": 18.524,
       "opened": "2026-11-18",
       "price_basis": "close_of_signal_bar"
-    },
-    "BTC": {
-      "side": "short",
-      "entry": 44774.6,
-      "stop": 51128.8778,
-      "size": 6.64,
-      "risk_amount": 0.94,
-      "sl_distance_pct": 14.192,
-      "opened": "2026-12-17",
-      "price_basis": "close_of_signal_bar"
     }
   },
   "closed": [
@@ -125,9 +115,21 @@
       "pnl_pct_net": -6.863,
       "pnl_amount": -0.4907,
       "why": "ema50_cross"
+    },
+    {
+      "symbol": "BTC",
+      "side": "short",
+      "entry": 44774.6,
+      "exit": 51128.8778,
+      "opened": "2026-12-17",
+      "closed": "2026-12-25",
+      "size": 6.64,
+      "pnl_pct_net": -14.332,
+      "pnl_amount": -0.9516,
+      "why": "stop"
     }
   ],
-  "consecutive_losses": 1,
+  "consecutive_losses": 2,
   "paused_until": "2026-09-19",
   "version": 3
 }
