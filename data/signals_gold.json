@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T13:35:10+00:00",
-  "run_date": "2026-12-25",
+  "generated_at": "2026-12-26T12:52:38+00:00",
+  "run_date": "2026-12-26",
   "spec_version": "cngoal-6.1",
   "engine_version": "0.9.2",
   "rules_config": {
@@ -225,9 +225,9 @@
     }
   ],
   "portfolio": {
-    "equity": 95.6099,
+    "equity": 93.637,
     "peak": 100.0,
-    "drawdown_pct": 4.39,
+    "drawdown_pct": 6.36,
     "halted": false,
     "risk_pct_per_trade": 1.0
   },
@@ -238,14 +238,14 @@
   "halts": [],
   "events": [],
   "data_health": {
-    "oldest_bar_age_days": 1,
+    "oldest_bar_age_days": 2,
     "stale_symbols": [],
     "per_symbol": [
       {
         "symbol": "XAU",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -253,7 +253,7 @@
         "symbol": "SLV",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -261,7 +261,7 @@
         "symbol": "USOIL",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       }
@@ -281,7 +281,7 @@
       "candle": "-",
       "in_position": true,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -298,7 +298,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -315,7 +315,7 @@
       "candle": "bullish pin bar",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     }
