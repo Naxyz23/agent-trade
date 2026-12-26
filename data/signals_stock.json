@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T14:17:16+00:00",
-  "run_date": "2026-12-25",
+  "generated_at": "2026-12-26T13:43:18+00:00",
+  "run_date": "2026-12-26",
   "spec_version": "cngoal-6.1",
   "engine_version": "0.9.2",
   "rules_config": {
@@ -24,51 +24,6 @@
   "universe_size": 13,
   "context_size": 3,
   "signals": [
-    {
-      "symbol": "JPM",
-      "rule": "cngoal_exit",
-      "kind": "exit",
-      "direction": "short",
-      "score": 95,
-      "price": 310.5799865722656,
-      "reasons": [
-        "ปิดไม้ SHORT — ชน SL (เปิด gap ข้าม SL — ได้ราคาเปิดจริง)",
-        "เข้าที่ 294.1 เมื่อ 2026-12-14 · ออกที่ 310.6 → -5.61% ก่อนค่าธรรมเนียม",
-        "กฎ v5.1 ปิดทั้งตอนกำไรและตอนขาดทุน — ไม่มีเงื่อนไข 'เฉพาะตอนกำไร'"
-      ],
-      "levels": {
-        "entry": 294.09,
-        "exit": 310.58,
-        "stop": 309.7992,
-        "close": 311.5,
-        "pnl_pct_gross": -5.61,
-        "pnl_pct_net": -5.75,
-        "reason": "stop_gap"
-      },
-      "evidence": {
-        "close": 311.5,
-        "open": 310.58,
-        "high": 312.15,
-        "low": 309.92,
-        "ema20": 309.8045,
-        "ema50": 320.3751,
-        "ema200": 324.4819,
-        "rsi14": 48.632,
-        "atr14": 6.3199,
-        "atr_pct": 2.0289,
-        "adx14": 28.7668,
-        "swing_low10": 288.09,
-        "swing_high10": 312.15,
-        "ret_5d": 3.5228,
-        "ret_20d": -1.6544,
-        "regime": "bear",
-        "candle": "-",
-        "spec": "cngoal-6.1"
-      },
-      "checklist": [],
-      "bar_date": "2026-12-24",
-      "asset_class": "stock"
-    },
     {
       "symbol": "AAPL",
       "rule": "setup_forming",
@@ -426,9 +381,9 @@
     }
   ],
   "portfolio": {
-    "equity": 94.5886,
+    "equity": 93.637,
     "peak": 100.0,
-    "drawdown_pct": 5.41,
+    "drawdown_pct": 6.36,
     "halted": false,
     "risk_pct_per_trade": 1.0
   },
@@ -437,18 +392,16 @@
     "paused_until": "2026-11-06"
   },
   "halts": [],
-  "events": [
-    "JPM: ปิดไม้ที่ 310.6 → -5.75% สุทธิ (-1.02 USDT)"
-  ],
+  "events": [],
   "data_health": {
-    "oldest_bar_age_days": 1,
+    "oldest_bar_age_days": 2,
     "stale_symbols": [],
     "per_symbol": [
       {
         "symbol": "NVDA",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -456,7 +409,7 @@
         "symbol": "MSFT",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -464,7 +417,7 @@
         "symbol": "AAPL",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -472,7 +425,7 @@
         "symbol": "GOOG",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -480,7 +433,7 @@
         "symbol": "META",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -488,7 +441,7 @@
         "symbol": "AMD",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -496,7 +449,7 @@
         "symbol": "TSM",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -504,7 +457,7 @@
         "symbol": "TSLA",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -512,7 +465,7 @@
         "symbol": "ORCL",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -520,7 +473,7 @@
         "symbol": "NFLX",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -528,7 +481,7 @@
         "symbol": "JPM",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -536,7 +489,7 @@
         "symbol": "LLY",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -544,7 +497,7 @@
         "symbol": "WMT",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -552,7 +505,7 @@
         "symbol": "SPY",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -560,7 +513,7 @@
         "symbol": "QQQ",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       },
@@ -568,7 +521,7 @@
         "symbol": "DXY",
         "source": "yahoo",
         "bar_date": "2026-12-24",
-        "bar_age_days": 1,
+        "bar_age_days": 2,
         "max_age_days": 5,
         "stale": false
       }
@@ -588,7 +541,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -605,7 +558,7 @@
       "candle": "bullish pin bar",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -622,7 +575,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -639,7 +592,7 @@
       "candle": "-",
       "in_position": true,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -656,7 +609,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -673,7 +626,7 @@
       "candle": "bearish pin bar",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -690,7 +643,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -707,7 +660,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -724,7 +677,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -741,7 +694,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -756,9 +709,9 @@
       "regime": "bear",
       "above_ema20": true,
       "candle": "-",
-      "in_position": true,
+      "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -775,7 +728,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -792,7 +745,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -809,7 +762,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -826,7 +779,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     },
@@ -843,7 +796,7 @@
       "candle": "-",
       "in_position": false,
       "bar_date": "2026-12-24",
-      "bar_age_days": 1,
+      "bar_age_days": 2,
       "source": "yahoo",
       "stale": false
     }
